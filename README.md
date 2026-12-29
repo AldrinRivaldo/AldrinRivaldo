@@ -33,4 +33,4 @@ I modeled a two-spine, four-leaf fabric in GNS3. A Python topology check found a
 
 During my IT infrastructure internship at Hotel NEO KBP, I worked with Cisco Meraki client VPN, DHCP, group policies and bandwidth limits. I also used wireless heatmaps to examine coverage and potential interference.
 
-**Lab tools** · Ubuntu Linux, GNS3, Cisco Packet Tracer, Docker, QEMU/KVM, Python, Git, Wireshark and tcpdump
+**Lab tools** · Ubuntu Linux, GNS3, Cisco Packet Tracer, Docker, QEMU/KVM, Python, Git, and Wireshark
