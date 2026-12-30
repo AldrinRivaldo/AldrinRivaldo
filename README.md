@@ -4,9 +4,11 @@
 
 I build network labs to answer a practical question. When a link fails, which path takes over, and how long do users lose connectivity?
 
-[AIONA 01 · Network design](https://github.com/AldrinRivaldo/aiona-enterprise-network-design) · [AIONA 02 · WAN resiliency](https://github.com/AldrinRivaldo/aiona-multivendor-wan-resiliency) · [Spine–Leaf](https://github.com/AldrinRivaldo/junos-evpn-vxlan-lab) · [Cisco Packet Tracer](https://github.com/AldrinRivaldo/cisco-enterprise-superlab)
+[01 · AIONA](#01--aiona) · [02 · Cisco Meraki](#02--cisco-meraki) · [03 · Spine–Leaf](#fabric) · [04 · Cisco Packet Tracer](#packet-tracer)
 
-## [AIONA 01 · Enterprise Network Design](https://github.com/AldrinRivaldo/aiona-enterprise-network-design)
+## 01 / AIONA
+
+### [AIONA 01 · Enterprise Network Design](https://github.com/AldrinRivaldo/aiona-enterprise-network-design)
 
 **4 sites · 15 VLANs · 22 network prefixes**
 
@@ -14,7 +16,7 @@ How much address space will each site need if headcount grows by 30%? I planned 
 
 [Repository](https://github.com/AldrinRivaldo/aiona-enterprise-network-design) · [High-level design](https://github.com/AldrinRivaldo/aiona-enterprise-network-design/blob/main/docs/architecture/high-level-design.md) · [Low-level design](https://github.com/AldrinRivaldo/aiona-enterprise-network-design/blob/main/docs/architecture/low-level-design.md)
 
-## [AIONA 02 · Multi-Vendor WAN Resiliency](https://github.com/AldrinRivaldo/aiona-multivendor-wan-resiliency)
+### [AIONA 02 · Multi-Vendor WAN Resiliency](https://github.com/AldrinRivaldo/aiona-multivendor-wan-resiliency)
 
 **MikroTik RouterOS · FRRouting · GNS3 · Python**
 
@@ -31,7 +33,16 @@ I estimated interruption from consecutive missed pings at 200 ms intervals and v
 
 [Explore the AIONA series and roadmap →](https://github.com/AldrinRivaldo/aiona-enterprise-lab)
 
-## [Spine–Leaf fabric](https://github.com/AldrinRivaldo/junos-evpn-vxlan-lab)
+## 02 / Cisco Meraki
+
+| Project | What I configured | Dashboard evidence |
+|---|---|---|
+| [**01 · Client VPN**](https://github.com/AldrinRivaldo/cisco-meraki-client-vpn) | L2TP/IPsec remote access from Windows | [Connected session · 6 min 36 s](https://github.com/AldrinRivaldo/cisco-meraki-client-vpn#session-evidence) |
+| [**02 · Group Policy & Traffic Shaping**](https://github.com/AldrinRivaldo/cisco-meraki-group-policy-traffic-shaping) | Guest bandwidth limits and four Layer 3 deny rules | [Policy editor and VLAN preview](https://github.com/AldrinRivaldo/cisco-meraki-group-policy-traffic-shaping) |
+
+<a id="fabric"></a>
+
+## 03 / [Spine–Leaf fabric](https://github.com/AldrinRivaldo/junos-evpn-vxlan-lab)
 
 **2 spines · 4 leaves · 6 leaf pairs**
 
@@ -39,7 +50,9 @@ I modeled a dual-ISP WAN and a data center fabric in GNS3. After removing either
 
 [Fabric design](https://github.com/AldrinRivaldo/junos-evpn-vxlan-lab/blob/main/docs/design.md) · [Validation scope](https://github.com/AldrinRivaldo/junos-evpn-vxlan-lab/blob/main/docs/validation.md)
 
-## [Cisco Packet Tracer](https://github.com/AldrinRivaldo/cisco-enterprise-superlab)
+<a id="packet-tracer"></a>
+
+## 04 / [Cisco Packet Tracer](https://github.com/AldrinRivaldo/cisco-enterprise-superlab)
 
 Four AgunaCourse exercises with device configurations, topology diagrams and verification steps. Open a diagram to inspect the corresponding IOS commands.
 
@@ -50,10 +63,6 @@ Four AgunaCourse exercises with device configurations, topology diagrams and ver
 | [![Wireless and NAT](https://github.com/AldrinRivaldo/cisco-enterprise-superlab/blob/main/topologies/03.webp?raw=true)](https://github.com/AldrinRivaldo/cisco-enterprise-superlab/blob/main/configs/03/README.md) | [![EtherChannel and HSRP](https://github.com/AldrinRivaldo/cisco-enterprise-superlab/blob/main/topologies/04.webp?raw=true)](https://github.com/AldrinRivaldo/cisco-enterprise-superlab/blob/main/configs/04/README.md) |
 
 ---
-
-## [Cisco Meraki Client VPN](https://github.com/AldrinRivaldo/cisco-meraki-client-vpn)
-
-During an IT infrastructure internship, I configured and tested remote access. The case study shows the Meraki gateway, Windows profile and connected session.
 
 **Infrastructure experience** · DHCP, group policies, bandwidth management and wireless coverage analysis.
 
