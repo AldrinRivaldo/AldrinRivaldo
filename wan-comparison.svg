@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 210" width="960" height="210" font-family="Arial,sans-serif">
+<title>Jakarta to Bandung — mean estimated service interruption</title>
+<rect width="960" height="210" fill="#10243a" rx="16"/>
+<g fill="#f6fbff" font-size="21"><text x="30" y="39" font-weight="bold">Jakarta → Bandung</text><text x="930" y="39" text-anchor="end" font-size="17" fill="#bfcede">OSPF  /  Mean service interruption</text>
+<text x="30" y="91">Link suspended</text><text x="30" y="142">Silent failure</text>
+<path d="M225 84h570M225 135h570" stroke="#243d56" stroke-width="18"/>
+<path d="M225 84h16.53" stroke="#4adfc3" stroke-width="18"/><path d="M225 135h490.2" stroke="#79b9ff" stroke-width="18"/>
+<g text-anchor="end" font-weight="bold"><text x="930" y="91" fill="#4adfc3">1.16 s</text><text x="930" y="142" fill="#79b9ff">34.40 s</text></g>
+<text x="30" y="187" font-size="16" fill="#bfcede">5 trials per scenario   /   350 probes per trial</text><text x="930" y="187" text-anchor="end" font-size="16" fill="#bfcede">Scale  0–40 seconds</text></g></svg>
