@@ -53,7 +53,7 @@ Four AgunaCourse exercises with device configurations, topology diagrams and ver
 
 ## [Cisco Meraki Client VPN](https://github.com/AldrinRivaldo/cisco-meraki-client-vpn)
 
-During an IT infrastructure internship, I configured and tested remote access. This case study explains how I used a TCP connectivity check and what remained unconfirmed about the connection failure.
+During an IT infrastructure internship, I configured and tested remote access. The case study shows the Meraki gateway, Windows profile and connected session.
 
 **Infrastructure experience** · DHCP, group policies, bandwidth management and wireless coverage analysis.
 
