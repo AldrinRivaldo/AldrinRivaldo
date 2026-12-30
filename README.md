@@ -4,7 +4,7 @@
 
 I build network labs to answer a practical question. When a link fails, which path takes over, and how long do users lose connectivity?
 
-[01 · AIONA](#01--aiona) · [02 · Cisco Meraki](#02--cisco-meraki) · [03 · Spine–Leaf](#fabric) · [04 · Cisco Packet Tracer](#packet-tracer)
+[01 · AIONA](#01--aiona) · [02 · Cisco Meraki](#02--cisco-meraki) · [03 · Spine–Leaf](#fabric) · [04 · Cisco Packet Tracer](#packet-tracer) · [05 · Wi-Fi Heatmaps](#wifi-coverage)
 
 ## 01 / AIONA
 
@@ -68,3 +68,15 @@ Four AgunaCourse exercises with device configurations, topology diagrams and ver
 **Infrastructure experience** · DHCP, group policies, bandwidth management and wireless coverage analysis.
 
 **Lab tools** · Ubuntu Linux, GNS3, Docker, QEMU/KVM, Python, Git and Wireshark
+
+<a id="wifi-coverage"></a>
+
+## 05 / [Wi-Fi Coverage Heatmaps](https://github.com/AldrinRivaldo/wireless-coverage-heatmap)
+
+I compared 2.4 GHz and 5 GHz signal predictions across two indoor layouts. At 5 GHz, **81% of Area A** and **80% of Area B** fell in the green category. I used the remaining areas to plan field checks.
+
+| [Area A · 5 GHz](https://github.com/AldrinRivaldo/wireless-coverage-heatmap#area-a) | [Area B · 5 GHz](https://github.com/AldrinRivaldo/wireless-coverage-heatmap#area-b) |
+|---|---|
+| [![Area A](https://github.com/AldrinRivaldo/wireless-coverage-heatmap/blob/HEAD/evidence/a-5ghz.png?raw=true)](https://github.com/AldrinRivaldo/wireless-coverage-heatmap#area-a) | [![Area B](https://github.com/AldrinRivaldo/wireless-coverage-heatmap/blob/HEAD/evidence/b-5ghz.png?raw=true)](https://github.com/AldrinRivaldo/wireless-coverage-heatmap#area-b) |
+
+[Compare all four heatmaps](https://github.com/AldrinRivaldo/wireless-coverage-heatmap) · [Field verification plan](https://github.com/AldrinRivaldo/wireless-coverage-heatmap#field-verification-plan)
