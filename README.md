@@ -39,6 +39,7 @@ I estimated interruption from consecutive missed pings at 200 ms intervals and v
 |---|---|---|
 | [**01 · Client VPN**](https://github.com/AldrinRivaldo/cisco-meraki-client-vpn) | L2TP/IPsec remote access from Windows | [Connected session · 6 min 36 s](https://github.com/AldrinRivaldo/cisco-meraki-client-vpn#session-evidence) |
 | [**02 · Group Policy & Traffic Shaping**](https://github.com/AldrinRivaldo/cisco-meraki-group-policy-traffic-shaping) | Guest bandwidth limits and four Layer 3 deny rules | [Policy editor and VLAN preview](https://github.com/AldrinRivaldo/cisco-meraki-group-policy-traffic-shaping) |
+| [**03 · DHCP & IP Address Management**](https://github.com/AldrinRivaldo/cisco-meraki-dhcp-ipam) | One-day DHCP lease and individual MAC-to-IP mappings | [94 fixed assignment rows](https://github.com/AldrinRivaldo/cisco-meraki-dhcp-ipam#evidence-index) |
 
 <a id="fabric"></a>
 
