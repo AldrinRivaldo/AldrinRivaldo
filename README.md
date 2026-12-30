@@ -51,6 +51,10 @@ Four AgunaCourse exercises with device configurations, topology diagrams and ver
 
 ---
 
-**Infrastructure experience** · At Hotel NEO KBP, I worked with Cisco Meraki client VPN, DHCP, group policies and bandwidth limits. I used wireless heatmaps to examine coverage and possible interference.
+## [Cisco Meraki Client VPN](https://github.com/AldrinRivaldo/cisco-meraki-client-vpn)
+
+During an IT infrastructure internship, I configured and tested remote access. This case study explains how I used a TCP connectivity check and what remained unconfirmed about the connection failure.
+
+**Infrastructure experience** · DHCP, group policies, bandwidth management and wireless coverage analysis.
 
 **Lab tools** · Ubuntu Linux, GNS3, Docker, QEMU/KVM, Python, Git and Wireshark
